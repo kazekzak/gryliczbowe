@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poradnik Powerball Analiza &#183; Gry Liczbowe</title>
+<meta name="description" content="Jak korzystać z aplikacji Powerball Analiza i jak dokładnie liczone są statystyki, generatory zakładów, symulacje i skaner kuponu.">
+<link rel="canonical" href="https://gryliczbowe.com/powerball-poradnik.html">
+<link rel="alternate" hreflang="pl" href="https://gryliczbowe.com/powerball-poradnik.html">
+<link rel="alternate" hreflang="en" href="https://gryliczbowe.com/en/powerball-guide.html">
+<link rel="alternate" hreflang="de" href="https://gryliczbowe.com/de/powerball-anleitung.html">
+<link rel="alternate" hreflang="fr" href="https://gryliczbowe.com/fr/powerball-guide.html">
+<link rel="alternate" hreflang="it" href="https://gryliczbowe.com/it/guida-powerball.html">
+<link rel="alternate" hreflang="es" href="https://gryliczbowe.com/es/guia-powerball.html">
+<link rel="alternate" hreflang="x-default" href="https://gryliczbowe.com/powerball-poradnik.html">
+<meta property="og:title" content="Poradnik Powerball Analiza">
+<meta property="og:description" content="Jak korzystać z aplikacji Powerball Analiza i jak dokładnie liczone są statystyki, generatory zakładów, symulacje i skaner kuponu.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gryliczbowe.com/powerball-poradnik.html">
+<link rel="stylesheet" href="wspolne.css">
+<style>
+.uwaga { border-left: 4px solid #CE93D8; background: #1B1030; padding: 14px 18px; border-radius: 6px; }
+.uwaga p { margin-bottom: 8px; color: #E0E0E0; }
+.spis { list-style: none; margin-left: 0; columns: 2; column-gap: 30px; }
+.spis a { color: #CE93D8; text-decoration: none; }
+.spis a:hover { text-decoration: underline; }
+a.wstecz { color: #CE93D8; text-decoration: none; font-size: 0.95em; }
+a.wstecz:hover { text-decoration: underline; }
+ol { margin-left: 22px; color: #BDBDBD; line-height: 1.9; margin-bottom: 12px; }
+section h3 { margin-top: 26px; margin-bottom: 8px; color: #E1BEE7; }
+table.wyniki td { vertical-align: top; }
+@media (max-width: 600px) { .spis { columns: 1; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><a href="index.html">&#127922; Gry Liczbowe</a></div>
+  <p>Analiza i statystyki dla gier liczbowych</p>
+</header>
+
+<nav>
+  <a href="index.html">Strona g&#322;&oacute;wna</a>
+  <a href="eurojackpot.html">EuroJackpot</a>
+  <a href="poradnik.html" class="aktywny">Poradniki</a>
+  <a href="eurojackpot-statystyki.html">Statystyki</a>
+  <a href="eurojackpot-wyniki.html">Wyniki</a>
+  <a href="duzylotek.html">Du&#380;y Lotek</a>
+  <a href="powerball.html">Powerball</a>
+  <a href="eurojackcoin.html">EuroJackCoin</a>
+</nav>
+
+<div class="langi">
+  <a href="powerball-poradnik.html" class="aktywny"><img src="flags/pl.svg" alt="PL" class="flag"></a>
+  <a href="en/powerball-guide.html"><img src="flags/gb.svg" alt="EN" class="flag"></a>
+  <a href="de/powerball-anleitung.html"><img src="flags/de.svg" alt="DE" class="flag"></a>
+  <a href="fr/powerball-guide.html"><img src="flags/fr.svg" alt="FR" class="flag"></a>
+  <a href="it/guida-powerball.html"><img src="flags/it.svg" alt="IT" class="flag"></a>
+  <a href="es/guia-powerball.html"><img src="flags/es.svg" alt="ES" class="flag"></a>
+</div>
+
+<main>
+
+  <section id="poradnik">
+    <p><a class="wstecz" href="poradnik.html">&#8592; Wszystkie poradniki</a></p>
+    <h1>Poradnik Powerball Analiza</h1>
+<p>Przewodnik po aplikacji: gdzie co jest i jak dokładnie liczone są wyniki.</p>
+<div class="uwaga"><p><strong>Losowania Powerball są od siebie niezależne. Żadna metoda, statystyka ani symulacja w tej aplikacji nie zwiększa szansy na wygraną. Pokazują wyłącznie historię losowań.</strong></p><p>Aplikacja nie sprzedaje losów i nie przyjmuje zakładów. Zapisane „zakłady” to notatki na Twoim telefonie.</p></div>
+
+<h2>1. Jak poruszać się po aplikacji</h2>
+<ul>
+<li><strong>Kulki na górze</strong> – dotknij, a się zakręcą: zwykłe losowanie 5 z 69 i 1 z 26.</li>
+<li><strong>„losowania”</strong> – historia losowań od 7.10.2015. Dotknij losowania, aby porównać je z historią i ze swoimi zakładami.</li>
+<li><strong>„aktualizuj”</strong> – pobiera nowsze losowania z internetu. Czerwona kropka znaczy, że od ostatniego dnia losowania (poniedziałek, środa, sobota) baza może być nieuzupełniona.</li>
+<li><strong>Flagi</strong> – język (EN, PL, DE, FR, IT, ES). <strong>„?”</strong> – informacje o aplikacji.</li>
+</ul>
+<p>Na dole są trzy zakładki: <strong>GRY</strong> (zakłady), <strong>ANALIZA</strong> (statystyki) i <strong>SYMULACJE</strong> (testy). Większość ekranów analiz ma wybór zakresu <strong>50 / 100 / 200 / wszystkie</strong> – to liczba ostatnich losowań, nie dni.</p>
+
+<h2>2. Jak liczone są statystyki</h2>
+<h3>Gorące / Zimne</h3>
+<ul>
+<li><strong>Częstotliwość</strong> – ile razy liczba padła w zakresie.</li>
+<li><strong>Ważona</strong> – nowsze losowania liczą się bardziej: najnowsze ma wagę równą liczbie losowań w zakresie, najstarsze 1.</li>
+<li><strong>Okno</strong> – tylko najnowsza 1/3 zakresu.</li>
+<li><strong>Percentyl</strong> – jaki procent liczb padał nie częściej niż ta.</li>
+</ul>
+<p>Kolory: czerwone – 10 liczb z najwyższym wynikiem, pomarańczowe – kolejne 10, niebieskie – dół rankingu (około 29 liczb). Dla Powerball: 2 czerwone, 2 pomarańczowe, około 16 niebieskich. Przy remisach liczby mogą się różnić.</p>
+<h3>Liczby zaległe</h3>
+<p>Zaległość to liczba losowań od ostatniego wystąpienia. Obok jest średnia przerwa. Czerwony wiersz: nieobecna przez co najmniej 30% zakresu, pomarańczowy: 15%, zielony: najwyżej 3%.</p>
+<h3>Trendy, pary, korelacje</h3>
+<ul>
+<li><strong>Trendy czasowe</strong> – porównują ostatnie N losowań z poprzednimi N (25 / 50 / 100 / 200). Trend rośnie lub maleje, gdy udział liczby zmienił się o więcej niż 2 punkty procentowe.</li>
+<li><strong>Pary liczb</strong> – które dwie liczby najczęściej padały razem.</li>
+<li><strong>Korelacje</strong> – lift = (wspólne wystąpienia × liczba losowań) / (częstość A × częstość B). 1 oznacza „jak przy przypadku”. Do listy najsilniejszych trafiają pary z co najmniej 2 wspólnymi wystąpieniami.</li>
+<li><strong>Następstwa</strong> – co padało w losowaniu bezpośrednio po tym z wybraną liczbą. Dla porównania: przy przypadku dana liczba główna pada w ok. 7% losowań, dana liczba Powerball w ok. 4%.</li>
+<li><strong>Analiza krzyżowa</strong> – dwie metody (Gorące, Zimne, Zaległe, Trendy) i ich część wspólna oraz liczby tylko z A i tylko z B.</li>
+</ul>
+<h3>Sumy i struktura</h3>
+<p><strong>Sumy liczb</strong> – suma 5 liczb głównych w każdym losowaniu: minimum, maksimum, średnia, mediana, histogram i środkowe 60% losowań. Teoretyczna średnia to 175. <strong>Analiza struktury</strong> – parzyste i nieparzyste (najczęściej 2+3 i 3+2, razem ok. 64% przy czystym przypadku) oraz rozstaw między najmniejszą a największą liczbą.</p>
+
+<h2>3. Zakłady</h2>
+<h3>Chybił Trafił</h3>
+<ul>
+<li><strong>LOSOWY</strong> – każda liczba ma równe szanse.</li>
+<li><strong>GORĄCE</strong> – z liczb częstszych niż średnia; częstsze mają większą wagę.</li>
+<li><strong>ZIMNE</strong> – z liczb rzadszych niż średnia; waga 1 / (częstość + 1).</li>
+<li><strong>ZALEGŁE</strong> – wynik = (zaległość + 1) / (częstość + 1); losowanie z 15 najwyższych liczb głównych i 7 liczb Powerball.</li>
+<li><strong>SYNTEZA</strong> – zestawy dzielone: 40% gorące, 30% zimne, 30% zaległe.</li>
+</ul>
+<h3>Własne liczby i Pewniaki</h3>
+<p><strong>Własne liczby</strong> – wybierasz sam, zapisujesz albo klikasz „Analizuj” (to niczego nie zapisuje). Przy niepełnym zestawie dostajesz analizę układów płatnych: ile razy te liczby padały razem i osobno. <strong>Pewniaki</strong> – zaznaczasz do 4 liczb głównych i 1 Powerball, resztę dobiera aplikacja: losowo, z 10 najgorętszych lub 10 najzimniejszych (Powerball: z 5).</p>
+<h3>Gra systemem</h3>
+<p>6–10 liczb głównych i 1 Powerball. System pełny to wszystkie kombinacje (6→6, 7→21, 8→56, 9→126, 10→252 zakłady). Skrócony bierze mniej więcej co trzecią (8→18, 9→42, 10→84) i <strong>nie gwarantuje trafień</strong>.</p>
+<h3>Broker stat.</h3>
+<p>Aplikacja układa ranking liczb i z miejsc 1–15 bierze 3 liczby, z miejsc 16–30 jedną, z pozostałych jedną. Liczba Powerball to jedna z 5 najczęstszych.</p>
+<ul>
+<li><strong>Bezpieczny</strong> – częstość.</li>
+<li><strong>Zrównoważony</strong> – częstość × 0,85 (10 najczęstszych), × 1,10 (miejsca 11–25), × 1 (reszta).</li>
+<li><strong>Agresywny</strong> – zaległość × 4 − częstość × 0,7.</li>
+<li><strong>Predykcyjny</strong> – częstość × 2,5 + 80 / (zaległość + 1) + 30 / (średnia przerwa + 1).</li>
+<li><strong>Random Forest</strong> – głosowanie 5 prostych rankingów (okna 50, 100 i 200; częstość i zaległość). To nie jest trenowany las losowy.</li>
+</ul>
+<h3>Moje zakłady i Wysłane</h3>
+<p>Zapisane zakłady możesz analizować, usuwać i oznaczać jako kupione (trafiają do „Wysłanych”). Przytrzymaj zakład, aby zaznaczyć kilka i zrobić z nich nowy. Aplikacja ostrzega przed duplikatem.</p>
+<h3>Skaner kuponu</h3>
+<ol>
+<li>Wejdź w „Skaner kuponu” i wybierz <strong>„Skanuj kamerą”</strong> albo <strong>„Z galerii”</strong>.</li>
+<li>Obejmij cały kupon: liczby i datę losowania. Trzymaj nieruchomo, w dobrym świetle.</li>
+<li>Obraz jest czytany <strong>na telefonie</strong>, nie jest wysyłany ani zapisywany. Zakład zapisuje się sam w „Wysłanych”, gdy kilka kolejnych klatek da ten sam odczyt.</li>
+<li><strong>Zawsze porównaj odczytane liczby z kuponem.</strong> Możesz je poprawić ręcznie.</li>
+</ol>
+
+<h2>4. Symulacje</h2>
+<ul>
+<li><strong>Test historyczny</strong> – ile razy zapisany zakład trafiłby każdą kategorię w całej historii.</li>
+<li><strong>Monte Carlo</strong> – 1000, 10 000 lub 100 000 całkowicie losowych losowań dla Twojego zakładu. Każdy zakład ma takie same szanse; różnice to przypadek.</li>
+<li><strong>Analiza predyktywna</strong> – mała sieć neuronowa (190 wejść, 40 neuronów, 95 wyjść) trenowana od zera przy każdym uruchomieniu, więc wyniki się różnią. „Score” to nie prawdopodobieństwo.</li>
+<li><strong>Backtest</strong> – metody Gorące, Zimne, Zaległe, Scoring (0,45 częstość + 0,30 świeżość + 0,25 trend) i Neural sprawdzone na starszych losowaniach. Punkty to skala porównawcza, nie pieniądze.</li>
+<li><strong>Backtest vs przypadek</strong> – metody kontra 1000 symulowanych graczy losujących na ślepo; percentyl 50% to dokładnie poziom przypadku.</li>
+</ul>
+
+<h2>5. Kategorie wygranych i szanse</h2>
+<p>„5+1” to 5 liczb głównych i Powerball.</p>
+<table class="wyniki"><thead><tr><th>Kategoria</th><th>Szansa na jeden zakład</th></tr></thead><tbody>
+<tr><td>5+1 (jackpot)</td><td>1 na 292 201 338</td></tr>
+<tr><td>5+0</td><td>1 na 11 688 054</td></tr>
+<tr><td>4+1</td><td>1 na 913 129</td></tr>
+<tr><td>4+0</td><td>1 na 36 525</td></tr>
+<tr><td>3+1</td><td>1 na 14 494</td></tr>
+<tr><td>3+0</td><td>1 na 580</td></tr>
+<tr><td>2+1</td><td>1 na 701</td></tr>
+<tr><td>1+1</td><td>1 na 92</td></tr>
+<tr><td>0+1</td><td>1 na 38</td></tr>
+</tbody></table>
+<p>Szansa na jakąkolwiek wygraną w jednym zakładzie to ok. 1 na 25. Kwoty ustala organizator – aplikacja ich nie podaje.</p>
+
+<h2>6. Najczęstsze pytania</h2>
+<p><strong>Czy któraś metoda zwiększa szansę na wygraną?</strong> Nie. Każda kombinacja ma taką samą szansę.</p>
+<p><strong>Ile kosztuje aplikacja?</strong> Obecnie jest darmowa i bez reklam.</p>
+<p><strong>Czy działa bez internetu?</strong> Tak. Internet jest potrzebny tylko do pobrania nowszych losowań.</p>
+<div class="uwaga"><p><strong>Pamiętaj: losowania są niezależne, a żadna metoda nie zwiększa szansy na wygraną. Graj rozsądnie i tylko dla zabawy.</strong></p></div>
+
+  </section>
+
+</main>
+
+<footer>
+  Kontakt: <a href="mailto:kontakt@gryliczbowe.com">kontakt@gryliczbowe.com</a><br>
+  &copy; 2026 Gry Liczbowe &middot; kazekzak
+</footer>
+
+<script data-goatcounter="https://gryliczbowe.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

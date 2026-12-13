@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guide de l’application Powerball &#183; Gry Liczbowe</title>
+<meta name="description" content="Comment utiliser l’application Powerball et comment sont calculés exactement les statistiques, les générateurs, les simulations et le scanner de ticket.">
+<link rel="canonical" href="https://gryliczbowe.com/fr/powerball-guide.html">
+<link rel="alternate" hreflang="pl" href="https://gryliczbowe.com/powerball-poradnik.html">
+<link rel="alternate" hreflang="en" href="https://gryliczbowe.com/en/powerball-guide.html">
+<link rel="alternate" hreflang="de" href="https://gryliczbowe.com/de/powerball-anleitung.html">
+<link rel="alternate" hreflang="fr" href="https://gryliczbowe.com/fr/powerball-guide.html">
+<link rel="alternate" hreflang="it" href="https://gryliczbowe.com/it/guida-powerball.html">
+<link rel="alternate" hreflang="es" href="https://gryliczbowe.com/es/guia-powerball.html">
+<link rel="alternate" hreflang="x-default" href="https://gryliczbowe.com/powerball-poradnik.html">
+<meta property="og:title" content="Guide de l’application Powerball">
+<meta property="og:description" content="Comment utiliser l’application Powerball et comment sont calculés exactement les statistiques, les générateurs, les simulations et le scanner de ticket.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gryliczbowe.com/fr/powerball-guide.html">
+<link rel="stylesheet" href="../wspolne.css">
+<style>
+.uwaga { border-left: 4px solid #CE93D8; background: #1B1030; padding: 14px 18px; border-radius: 6px; }
+.uwaga p { margin-bottom: 8px; color: #E0E0E0; }
+.spis { list-style: none; margin-left: 0; columns: 2; column-gap: 30px; }
+.spis a { color: #CE93D8; text-decoration: none; }
+.spis a:hover { text-decoration: underline; }
+a.wstecz { color: #CE93D8; text-decoration: none; font-size: 0.95em; }
+a.wstecz:hover { text-decoration: underline; }
+ol { margin-left: 22px; color: #BDBDBD; line-height: 1.9; margin-bottom: 12px; }
+section h3 { margin-top: 26px; margin-bottom: 8px; color: #E1BEE7; }
+table.wyniki td { vertical-align: top; }
+@media (max-width: 600px) { .spis { columns: 1; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><a href="index.html">&#127922; Gry Liczbowe</a></div>
+  <p>Analyse et statistiques pour les jeux de nombres</p>
+</header>
+
+<nav>
+  <a href="index.html">Accueil</a>
+  <a href="eurojackpot.html">EuroJackpot</a>
+  <a href="guides.html" class="aktywny">Guides</a>
+  <a href="eurojackpot-statistiques.html">Statistiques</a>
+  <a href="eurojackpot-resultats.html">R&#233;sultats</a>
+  <a href="duzylotek.html">Du&#380;y Lotek</a>
+  <a href="powerball.html">Powerball</a>
+  <a href="eurojackcoin.html">EuroJackCoin</a>
+</nav>
+
+<div class="langi">
+  <a href="../powerball-poradnik.html"><img src="../flags/pl.svg" alt="PL" class="flag"></a>
+  <a href="../en/powerball-guide.html"><img src="../flags/gb.svg" alt="EN" class="flag"></a>
+  <a href="../de/powerball-anleitung.html"><img src="../flags/de.svg" alt="DE" class="flag"></a>
+  <a href="../fr/powerball-guide.html" class="aktywny"><img src="../flags/fr.svg" alt="FR" class="flag"></a>
+  <a href="../it/guida-powerball.html"><img src="../flags/it.svg" alt="IT" class="flag"></a>
+  <a href="../es/guia-powerball.html"><img src="../flags/es.svg" alt="ES" class="flag"></a>
+</div>
+
+<main>
+
+  <section id="poradnik">
+    <p><a class="wstecz" href="guides.html">&#8592; Tous les guides</a></p>
+    <h1>Guide de l’application Powerball</h1>
+<p>Visite de l’application : où tout se trouve et comment les résultats sont calculés.</p>
+<div class="uwaga"><p><strong>Les tirages Powerball sont indépendants les uns des autres. Aucune méthode, statistique ou simulation de cette application n’augmente vos chances de gagner. Elles décrivent seulement les tirages passés.</strong></p><p>L’application ne vend pas de tickets et ne prend pas de paris. Les « paris » enregistrés sont de simples notes sur votre téléphone.</p></div>
+
+<h2>1. Se repérer</h2>
+<ul>
+<li><strong>Boules en haut</strong> – touchez pour les faire tourner : un tirage purement aléatoire, 5 sur 69 et 1 sur 26.</li>
+<li><strong>« tirages »</strong> – historique depuis le 7 octobre 2015. Touchez un tirage pour le comparer à l’historique et à vos paris.</li>
+<li><strong>« Mettre à jour »</strong> – télécharge les tirages récents. Un point rouge signale qu’il peut manquer des tirages depuis le dernier jour de tirage (lundi, mercredi, samedi).</li>
+<li><strong>Drapeaux</strong> – langue (EN, PL, DE, FR, IT, ES). <strong>« ? »</strong> – à propos.</li>
+</ul>
+<p>Trois onglets : <strong>jeux</strong> (paris), <strong>analyse</strong> (statistiques) et <strong>tests</strong> (simulations). La plupart des analyses proposent <strong>50 / 100 / 200 / tous</strong> : ce sont les derniers tirages, pas des jours.</p>
+
+<h2>2. Le calcul des statistiques</h2>
+<h3>Chauds / Froids</h3>
+<ul>
+<li><strong>Fréquence</strong> – combien de fois un numéro est sorti dans la plage.</li>
+<li><strong>Pondérée</strong> – les tirages récents comptent plus : le plus récent a un poids égal au nombre de tirages de la plage, le plus ancien 1.</li>
+<li><strong>Fenêtre</strong> – seulement le tiers le plus récent.</li>
+<li><strong>Percentile</strong> – la part des numéros sortis pas plus souvent que celui-ci.</li>
+</ul>
+<p>Couleurs : rouge – les 10 numéros les mieux classés, orange – les 10 suivants, bleu – le bas du classement (environ 29 numéros). Pour le Powerball : 2 rouges, 2 orange, environ 16 bleus. Les ex æquo peuvent changer ces nombres.</p>
+<h3>Numéros en retard</h3>
+<p>Nombre de tirages depuis la dernière sortie, avec l’écart moyen. Ligne rouge : absent depuis au moins 30 % de la plage, orange : 15 %, verte : 3 % au plus.</p>
+<h3>Tendances, paires, corrélations</h3>
+<ul>
+<li><strong>Tendances temporelles</strong> – les N derniers tirages face aux N précédents (25 / 50 / 100 / 200). Hausse ou baisse si la part du numéro a changé de plus de 2 points.</li>
+<li><strong>Paires de numéros</strong> – les deux numéros sortis le plus souvent ensemble.</li>
+<li><strong>Corrélations</strong> – lift = (sorties communes × nombre de tirages) / (fréquence A × fréquence B). 1 signifie « comme le hasard ». La liste des plus fortes exige au moins 2 sorties communes.</li>
+<li><strong>Séquences</strong> – ce qui est sorti au tirage suivant celui du numéro choisi. À titre de comparaison : par hasard, un numéro principal sort dans environ 7 % des tirages, un Powerball dans environ 4 %.</li>
+<li><strong>Analyse croisée</strong> – deux méthodes (Chauds, Froids, En retard, Tendances) : les numéros communs, puis ceux de A seul et de B seul.</li>
+</ul>
+<h3>Sommes et structure</h3>
+<p><strong>Sommes</strong> – somme des 5 numéros principaux de chaque tirage : minimum, maximum, moyenne, médiane, histogramme et les 60 % centraux. La moyenne théorique est 175. <strong>Structure</strong> – pairs et impairs (2+3 et 3+2 sont les plus fréquents, environ 64 % à eux deux par pur hasard) et étendue entre le plus petit et le plus grand.</p>
+
+<h2>3. Les paris</h2>
+<h3>Touché ou Raté (générateur)</h3>
+<ul>
+<li><strong>ALÉATOIRE</strong> – chaque numéro a la même chance.</li>
+<li><strong>CHAUDS</strong> – parmi les numéros plus fréquents que la moyenne ; les plus fréquents pèsent davantage.</li>
+<li><strong>FROIDS</strong> – parmi les moins fréquents ; poids 1 / (fréquence + 1).</li>
+<li><strong>EN RETARD</strong> – score = (tirages depuis la dernière sortie + 1) / (fréquence + 1) ; choix parmi les 15 meilleurs numéros et 7 Powerball.</li>
+<li><strong>SYNTHÈSE</strong> – 40 % chauds, 30 % froids, 30 % en retard.</li>
+</ul>
+<h3>Numéros perso et favoris</h3>
+<p><strong>Numéros perso</strong> – choisissez, enregistrez ou touchez « Analyser » (rien n’est enregistré). Avec une sélection incomplète, vous voyez les combinaisons gagnantes : combien de fois ces numéros sont sortis ensemble et séparément. <strong>Numéros favoris</strong> – marquez jusqu’à 4 numéros et 1 Powerball ; l’application complète au hasard, parmi les 10 plus chauds ou les 10 plus froids (Powerball : parmi 5).</p>
+<h3>Jeu système</h3>
+<p>6 à 10 numéros et 1 Powerball. Le système complet réunit toutes les combinaisons (6→6, 7→21, 8→56, 9→126, 10→252 paris). Le système court en prend environ une sur trois (8→18, 9→42, 10→84) et <strong>ne garantit aucun résultat</strong>.</p>
+<h3>Courtier statistique</h3>
+<p>L’application classe les numéros, puis en prend 3 aux places 1–15, un aux places 16–30 et un dans le reste. Le Powerball est l’un des 5 plus fréquents.</p>
+<ul>
+<li><strong>Sûr</strong> – fréquence.</li>
+<li><strong>Équilibré</strong> – fréquence × 0,85 (10 premiers), × 1,10 (places 11–25), × 1 (reste).</li>
+<li><strong>Agressif</strong> – tirages depuis la dernière sortie × 4 − fréquence × 0,7.</li>
+<li><strong>Prédictif</strong> – fréquence × 2,5 + 80 / (tirages depuis la dernière sortie + 1) + 30 / (écart moyen + 1).</li>
+<li><strong>Random Forest</strong> – vote de 5 classements simples (fenêtres 50, 100, 200 ; fréquence et retard). Ce n’est pas une forêt aléatoire entraînée.</li>
+</ul>
+<h3>Mes paris et Paris envoyés</h3>
+<p>Les paris enregistrés peuvent être analysés, supprimés et marqués comme achetés (ils passent dans « Paris envoyés »). Un appui long permet d’en sélectionner plusieurs et d’en créer un nouveau. L’application signale les doublons.</p>
+<h3>Scanner de ticket</h3>
+<ol>
+<li>Ouvrez « Scanner de ticket » puis <strong>« Scanner avec la caméra »</strong> ou <strong>« Depuis la galerie »</strong>.</li>
+<li>Cadrez tout le ticket : numéros et date du tirage. Restez immobile, avec une bonne lumière.</li>
+<li>L’image est lue <strong>sur le téléphone</strong> ; elle n’est ni envoyée ni enregistrée. Le pari s’ajoute seul à « Paris envoyés » quand plusieurs images de suite donnent la même lecture.</li>
+<li><strong>Vérifiez toujours les numéros sur votre ticket.</strong> Vous pouvez les corriger à la main.</li>
+</ol>
+
+<h2>4. Les simulations</h2>
+<ul>
+<li><strong>Test historique</strong> – combien de fois un pari enregistré aurait atteint chaque rang sur tout l’historique.</li>
+<li><strong>Monte Carlo</strong> – 1 000, 10 000 ou 100 000 tirages totalement aléatoires contre votre pari. Tous les paris ont les mêmes chances ; les écarts sont dus au hasard.</li>
+<li><strong>Analyse prédictive</strong> – petit réseau de neurones (190 entrées, 40 neurones, 95 sorties) entraîné à chaque fois de zéro : les résultats varient. Le « score » n’est pas une probabilité.</li>
+<li><strong>Backtest</strong> – Chauds, Froids, En retard, Scoring (0,45 fréquence + 0,30 récence + 0,25 tendance) et Neural testés sur d’anciens tirages. Les points servent à comparer, ce n’est pas de l’argent.</li>
+<li><strong>Backtest vs hasard</strong> – les méthodes face à 1000 joueurs simulés qui jouent à l’aveugle ; 50 % correspond exactement au hasard.</li>
+</ul>
+
+<h2>5. Rangs de gain et chances</h2>
+<p>« 5+1 » signifie 5 numéros principaux et le Powerball.</p>
+<table class="wyniki"><thead><tr><th>Rang de gain</th><th>Chance par pari</th></tr></thead><tbody>
+<tr><td>5+1 (jackpot)</td><td>1 sur 292 201 338</td></tr>
+<tr><td>5+0</td><td>1 sur 11 688 054</td></tr>
+<tr><td>4+1</td><td>1 sur 913 129</td></tr>
+<tr><td>4+0</td><td>1 sur 36 525</td></tr>
+<tr><td>3+1</td><td>1 sur 14 494</td></tr>
+<tr><td>3+0</td><td>1 sur 580</td></tr>
+<tr><td>2+1</td><td>1 sur 701</td></tr>
+<tr><td>1+1</td><td>1 sur 92</td></tr>
+<tr><td>0+1</td><td>1 sur 38</td></tr>
+</tbody></table>
+<p>La chance d’obtenir un gain quelconque avec un pari est d’environ 1 sur 25. Les montants sont fixés par l’organisateur – l’application ne les affiche pas.</p>
+
+<h2>6. Questions fréquentes</h2>
+<p><strong>Une méthode augmente-t-elle mes chances ?</strong> Non. Chaque combinaison a la même chance.</p>
+<p><strong>Combien coûte l’application ?</strong> Elle est actuellement gratuite et sans publicité.</p>
+<p><strong>Fonctionne-t-elle hors ligne ?</strong> Oui. Internet ne sert qu’à télécharger les tirages récents.</p>
+<div class="uwaga"><p><strong>Rappel : les tirages sont indépendants et aucune méthode n’augmente vos chances. Jouez de façon responsable et pour le plaisir.</strong></p></div>
+
+  </section>
+
+</main>
+
+<footer>
+  Contact : <a href="mailto:kontakt@gryliczbowe.com">kontakt@gryliczbowe.com</a><br>
+  &copy; 2026 Gry Liczbowe &middot; kazekzak
+</footer>
+
+<script data-goatcounter="https://gryliczbowe.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guía de la app Powerball &#183; Gry Liczbowe</title>
+<meta name="description" content="Cómo usar la app Powerball y cómo se calculan exactamente las estadísticas, los generadores de boletos, las simulaciones y el escáner.">
+<link rel="canonical" href="https://gryliczbowe.com/es/guia-powerball.html">
+<link rel="alternate" hreflang="pl" href="https://gryliczbowe.com/powerball-poradnik.html">
+<link rel="alternate" hreflang="en" href="https://gryliczbowe.com/en/powerball-guide.html">
+<link rel="alternate" hreflang="de" href="https://gryliczbowe.com/de/powerball-anleitung.html">
+<link rel="alternate" hreflang="fr" href="https://gryliczbowe.com/fr/powerball-guide.html">
+<link rel="alternate" hreflang="it" href="https://gryliczbowe.com/it/guida-powerball.html">
+<link rel="alternate" hreflang="es" href="https://gryliczbowe.com/es/guia-powerball.html">
+<link rel="alternate" hreflang="x-default" href="https://gryliczbowe.com/powerball-poradnik.html">
+<meta property="og:title" content="Guía de la app Powerball">
+<meta property="og:description" content="Cómo usar la app Powerball y cómo se calculan exactamente las estadísticas, los generadores de boletos, las simulaciones y el escáner.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gryliczbowe.com/es/guia-powerball.html">
+<link rel="stylesheet" href="../wspolne.css">
+<style>
+.uwaga { border-left: 4px solid #CE93D8; background: #1B1030; padding: 14px 18px; border-radius: 6px; }
+.uwaga p { margin-bottom: 8px; color: #E0E0E0; }
+.spis { list-style: none; margin-left: 0; columns: 2; column-gap: 30px; }
+.spis a { color: #CE93D8; text-decoration: none; }
+.spis a:hover { text-decoration: underline; }
+a.wstecz { color: #CE93D8; text-decoration: none; font-size: 0.95em; }
+a.wstecz:hover { text-decoration: underline; }
+ol { margin-left: 22px; color: #BDBDBD; line-height: 1.9; margin-bottom: 12px; }
+section h3 { margin-top: 26px; margin-bottom: 8px; color: #E1BEE7; }
+table.wyniki td { vertical-align: top; }
+@media (max-width: 600px) { .spis { columns: 1; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><a href="index.html">&#127922; Gry Liczbowe</a></div>
+  <p>Análisis y estadísticas de loterías</p>
+</header>
+
+<nav>
+  <a href="../en/index.html">Inicio</a>
+  <a href="../en/eurojackpot.html">EuroJackpot</a>
+  <a href="../en/guides.html" class="aktywny">Guías</a>
+  <a href="../en/eurojackpot-statistics.html">Statistics</a>
+  <a href="../en/eurojackpot-results.html">Results</a>
+  <a href="../en/duzylotek.html">Du&#380;y Lotek</a>
+  <a href="../en/powerball.html">Powerball</a>
+  <a href="../en/eurojackcoin.html">EuroJackCoin</a>
+</nav>
+
+<div class="langi">
+  <a href="../powerball-poradnik.html"><img src="../flags/pl.svg" alt="PL" class="flag"></a>
+  <a href="../en/powerball-guide.html"><img src="../flags/gb.svg" alt="EN" class="flag"></a>
+  <a href="../de/powerball-anleitung.html"><img src="../flags/de.svg" alt="DE" class="flag"></a>
+  <a href="../fr/powerball-guide.html"><img src="../flags/fr.svg" alt="FR" class="flag"></a>
+  <a href="../it/guida-powerball.html"><img src="../flags/it.svg" alt="IT" class="flag"></a>
+  <a href="../es/guia-powerball.html" class="aktywny"><img src="../flags/es.svg" alt="ES" class="flag"></a>
+</div>
+
+<main>
+
+  <section id="poradnik">
+    <p><a class="wstecz" href="../en/guides.html">&#8592; Todas las guías (en inglés)</a></p>
+    <h1>Guía de la app Powerball</h1>
+<p>Un recorrido por la app: dónde está cada cosa y cómo se calculan los resultados.</p>
+<div class="uwaga"><p><strong>Los sorteos de Powerball son independientes entre sí. Ningún método, estadística ni simulación de esta app aumenta la probabilidad de ganar. Solo describen sorteos pasados.</strong></p><p>La app no vende boletos ni acepta apuestas. Los «boletos» guardados son solo notas en tu teléfono.</p></div>
+
+<h2>1. Cómo moverse por la app</h2>
+<ul>
+<li><strong>Bolas de arriba</strong> – tócalas para girar: un sorteo puramente aleatorio, 5 de 69 y 1 de 26.</li>
+<li><strong>«sorteos»</strong> – historial desde el 7 de octubre de 2015. Toca un sorteo para compararlo con el historial y con tus boletos.</li>
+<li><strong>«Actualizar»</strong> – descarga los sorteos más recientes. Un punto rojo indica que pueden faltar sorteos desde el último día de sorteo (lunes, miércoles, sábado).</li>
+<li><strong>Banderas</strong> – idioma (EN, PL, DE, FR, IT, ES). <strong>«?»</strong> – acerca de la app.</li>
+</ul>
+<p>Hay tres pestañas: <strong>juegos</strong> (boletos), <strong>análisis</strong> (estadísticas) y <strong>pruebas</strong> (simulaciones). Casi todos los análisis ofrecen <strong>50 / 100 / 200 / todos</strong>: son los últimos sorteos, no días.</p>
+
+<h2>2. Cómo se calculan las estadísticas</h2>
+<h3>Calientes / Fríos</h3>
+<ul>
+<li><strong>Frecuencia</strong> – cuántas veces salió un número en el rango.</li>
+<li><strong>Ponderado</strong> – los sorteos recientes cuentan más: el más nuevo pesa tanto como el número de sorteos del rango, el más antiguo 1.</li>
+<li><strong>Ventana</strong> – solo el tercio más reciente.</li>
+<li><strong>Percentil</strong> – qué parte de los números no salió más veces que este.</li>
+</ul>
+<p>Colores: rojo – los 10 números más altos, naranja – los 10 siguientes, azul – el final de la clasificación (unos 29 números). En el Powerball: 2 rojos, 2 naranjas, unos 16 azules. Los empates pueden cambiar estas cantidades.</p>
+<h3>Números atrasados</h3>
+<p>Cuántos sorteos han pasado desde su última salida, con el intervalo medio. Fila roja: ausente al menos el 30 % del rango, naranja: 15 %, verde: 3 % como máximo.</p>
+<h3>Tendencias, parejas, correlaciones</h3>
+<ul>
+<li><strong>Tendencias</strong> – los últimos N sorteos frente a los N anteriores (25 / 50 / 100 / 200). Suben o bajan si la proporción del número cambió más de 2 puntos.</li>
+<li><strong>Parejas de números</strong> – los dos números que más veces salieron juntos.</li>
+<li><strong>Correlaciones</strong> – lift = (salidas conjuntas × número de sorteos) / (frecuencia A × frecuencia B). 1 significa «como el azar». La lista de las más fuertes exige al menos 2 salidas conjuntas.</li>
+<li><strong>Secuencias</strong> – qué salió en el sorteo siguiente al del número elegido. Como referencia: por azar, un número principal sale en cerca del 7 % de los sorteos y un Powerball en cerca del 4 %.</li>
+<li><strong>Análisis cruzado</strong> – dos métodos (Calientes, Fríos, Atrasados, Tendencias): los números comunes y los que están solo en A o solo en B.</li>
+</ul>
+<h3>Sumas y estructura</h3>
+<p><strong>Sumas de números</strong> – suma de los 5 números principales de cada sorteo: mínimo, máximo, media, mediana, histograma y el 60 % central. La media teórica es 175. <strong>Estructura</strong> – pares e impares (2+3 y 3+2 son lo más frecuente, cerca del 64 % entre ambos por puro azar) y la amplitud entre el menor y el mayor.</p>
+
+<h2>3. Boletos</h2>
+<h3>Al azar (generador)</h3>
+<ul>
+<li><strong>ALEATORIO</strong> – todos los números tienen la misma probabilidad.</li>
+<li><strong>CALIENTES</strong> – entre los más frecuentes que la media; cuanto más frecuente, más peso.</li>
+<li><strong>FRÍOS</strong> – entre los menos frecuentes; peso 1 / (frecuencia + 1).</li>
+<li><strong>ATRASADOS</strong> – puntuación = (sorteos desde la última salida + 1) / (frecuencia + 1); se elige entre los 15 mejores números y 7 Powerball.</li>
+<li><strong>SÍNTESIS</strong> – 40 % calientes, 30 % fríos, 30 % atrasados.</li>
+</ul>
+<h3>Números propios y favoritos</h3>
+<p><strong>Números propios</strong> – elige, guarda o toca «Analizar» (no guarda nada). Con una selección incompleta verás las combinaciones con premio: cuántas veces salieron esos números juntos y por separado. <strong>Números favoritos</strong> – marca hasta 4 números y 1 Powerball; la app completa al azar, entre los 10 más calientes o los 10 más fríos (Powerball: entre 5).</p>
+<h3>Juego de sistema</h3>
+<p>De 6 a 10 números y 1 Powerball. El sistema completo son todas las combinaciones (6→6, 7→21, 8→56, 9→126, 10→252 boletos). El reducido toma más o menos una de cada tres (8→18, 9→42, 10→84) y <strong>no garantiza aciertos</strong>.</p>
+<h3>Bróker estadístico</h3>
+<p>La app ordena los números y toma 3 de los puestos 1–15, uno de los puestos 16–30 y uno del resto. El Powerball es uno de los 5 más frecuentes.</p>
+<ul>
+<li><strong>Segura</strong> – frecuencia.</li>
+<li><strong>Equilibrada</strong> – frecuencia × 0,85 (10 primeros), × 1,10 (puestos 11–25), × 1 (resto).</li>
+<li><strong>Agresiva</strong> – sorteos desde la última salida × 4 − frecuencia × 0,7.</li>
+<li><strong>Predictiva</strong> – frecuencia × 2,5 + 80 / (sorteos desde la última salida + 1) + 30 / (intervalo medio + 1).</li>
+<li><strong>Random Forest</strong> – votación de 5 clasificaciones sencillas (ventanas de 50, 100 y 200; frecuencia y atraso). No es un bosque aleatorio entrenado.</li>
+</ul>
+<h3>Mis boletos y Boletos enviados</h3>
+<p>Los boletos guardados se pueden analizar, borrar y marcar como comprados (pasan a «Boletos enviados»). Mantén pulsado para elegir varios y crear uno nuevo. La app avisa de los duplicados.</p>
+<h3>Escáner de boletos</h3>
+<ol>
+<li>Abre «Escáner de boletos» y elige <strong>«Escanear con cámara»</strong> o <strong>«De la galería»</strong>.</li>
+<li>Encuadra el boleto entero: números y fecha del sorteo. Mantén firme el teléfono, con buena luz.</li>
+<li>La imagen se lee <strong>en el teléfono</strong>; no se envía ni se guarda. El boleto se añade solo a «Boletos enviados» cuando varios fotogramas seguidos dan la misma lectura.</li>
+<li><strong>Comprueba siempre los números con tu boleto.</strong> Puedes corregirlos a mano.</li>
+</ol>
+
+<h2>4. Simulaciones</h2>
+<ul>
+<li><strong>Prueba histórica</strong> – cuántas veces un boleto guardado habría acertado cada categoría en todo el historial.</li>
+<li><strong>Monte Carlo</strong> – 1.000, 10.000 o 100.000 sorteos totalmente aleatorios contra tu boleto. Todos los boletos tienen las mismas probabilidades; las diferencias son azar.</li>
+<li><strong>Análisis predictivo</strong> – una pequeña red neuronal (190 entradas, 40 neuronas, 95 salidas) entrenada desde cero cada vez, así que los resultados cambian. La «puntuación» no es una probabilidad.</li>
+<li><strong>Backtest</strong> – Calientes, Fríos, Atrasados, Scoring (0,45 frecuencia + 0,30 actualidad + 0,25 tendencia) y Neural probados con sorteos anteriores. Los puntos sirven para comparar, no son dinero.</li>
+<li><strong>Backtest vs azar</strong> – los métodos contra 1000 jugadores simulados que eligen a ciegas; el 50 % es exactamente el azar.</li>
+</ul>
+
+<h2>5. Categorías de premio y probabilidades</h2>
+<p>«5+1» son 5 números principales y el Powerball.</p>
+<table class="wyniki"><thead><tr><th>Categoría de premio</th><th>Probabilidad por boleto</th></tr></thead><tbody>
+<tr><td>5+1 (jackpot)</td><td>1 entre 292 201 338</td></tr>
+<tr><td>5+0</td><td>1 entre 11 688 054</td></tr>
+<tr><td>4+1</td><td>1 entre 913 129</td></tr>
+<tr><td>4+0</td><td>1 entre 36 525</td></tr>
+<tr><td>3+1</td><td>1 entre 14 494</td></tr>
+<tr><td>3+0</td><td>1 entre 580</td></tr>
+<tr><td>2+1</td><td>1 entre 701</td></tr>
+<tr><td>1+1</td><td>1 entre 92</td></tr>
+<tr><td>0+1</td><td>1 entre 38</td></tr>
+</tbody></table>
+<p>La probabilidad de ganar algún premio con un boleto es de cerca de 1 entre 25. Los importes los fija el organizador; la app no los muestra.</p>
+
+<h2>6. Preguntas frecuentes</h2>
+<p><strong>¿Algún método mejora mis probabilidades?</strong> No. Todas las combinaciones tienen la misma probabilidad.</p>
+<p><strong>¿Cuánto cuesta la app?</strong> Actualmente es gratis y sin anuncios.</p>
+<p><strong>¿Funciona sin conexión?</strong> Sí. Internet solo hace falta para descargar sorteos recientes.</p>
+<div class="uwaga"><p><strong>Recuerda: los sorteos son independientes y ningún método aumenta la probabilidad de ganar. Juega con responsabilidad y solo por diversión.</strong></p></div>
+
+  </section>
+
+</main>
+
+<footer>
+  Contact: <a href="mailto:kontakt@gryliczbowe.com">kontakt@gryliczbowe.com</a><br>
+  &copy; 2026 Gry Liczbowe &middot; kazekzak
+</footer>
+
+<script data-goatcounter="https://gryliczbowe.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

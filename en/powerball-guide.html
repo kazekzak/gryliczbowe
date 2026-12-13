@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Powerball Analyzer guide &#183; Gry Liczbowe</title>
+<meta name="description" content="How to use the Powerball Analyzer app and exactly how its statistics, number generators, simulations and ticket scanner work.">
+<link rel="canonical" href="https://gryliczbowe.com/en/powerball-guide.html">
+<link rel="alternate" hreflang="pl" href="https://gryliczbowe.com/powerball-poradnik.html">
+<link rel="alternate" hreflang="en" href="https://gryliczbowe.com/en/powerball-guide.html">
+<link rel="alternate" hreflang="de" href="https://gryliczbowe.com/de/powerball-anleitung.html">
+<link rel="alternate" hreflang="fr" href="https://gryliczbowe.com/fr/powerball-guide.html">
+<link rel="alternate" hreflang="it" href="https://gryliczbowe.com/it/guida-powerball.html">
+<link rel="alternate" hreflang="es" href="https://gryliczbowe.com/es/guia-powerball.html">
+<link rel="alternate" hreflang="x-default" href="https://gryliczbowe.com/powerball-poradnik.html">
+<meta property="og:title" content="Powerball Analyzer guide">
+<meta property="og:description" content="How to use the Powerball Analyzer app and exactly how its statistics, number generators, simulations and ticket scanner work.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gryliczbowe.com/en/powerball-guide.html">
+<link rel="stylesheet" href="../wspolne.css">
+<style>
+.uwaga { border-left: 4px solid #CE93D8; background: #1B1030; padding: 14px 18px; border-radius: 6px; }
+.uwaga p { margin-bottom: 8px; color: #E0E0E0; }
+.spis { list-style: none; margin-left: 0; columns: 2; column-gap: 30px; }
+.spis a { color: #CE93D8; text-decoration: none; }
+.spis a:hover { text-decoration: underline; }
+a.wstecz { color: #CE93D8; text-decoration: none; font-size: 0.95em; }
+a.wstecz:hover { text-decoration: underline; }
+ol { margin-left: 22px; color: #BDBDBD; line-height: 1.9; margin-bottom: 12px; }
+section h3 { margin-top: 26px; margin-bottom: 8px; color: #E1BEE7; }
+table.wyniki td { vertical-align: top; }
+@media (max-width: 600px) { .spis { columns: 1; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><a href="index.html">&#127922; Gry Liczbowe</a></div>
+  <p>Analysis and statistics for number games</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="eurojackpot.html">EuroJackpot</a>
+  <a href="guides.html" class="aktywny">Guides</a>
+  <a href="eurojackpot-statistics.html">Statistics</a>
+  <a href="eurojackpot-results.html">Results</a>
+  <a href="duzylotek.html">Du&#380;y Lotek</a>
+  <a href="powerball.html">Powerball</a>
+  <a href="eurojackcoin.html">EuroJackCoin</a>
+</nav>
+
+<div class="langi">
+  <a href="../powerball-poradnik.html"><img src="../flags/pl.svg" alt="PL" class="flag"></a>
+  <a href="../en/powerball-guide.html" class="aktywny"><img src="../flags/gb.svg" alt="EN" class="flag"></a>
+  <a href="../de/powerball-anleitung.html"><img src="../flags/de.svg" alt="DE" class="flag"></a>
+  <a href="../fr/powerball-guide.html"><img src="../flags/fr.svg" alt="FR" class="flag"></a>
+  <a href="../it/guida-powerball.html"><img src="../flags/it.svg" alt="IT" class="flag"></a>
+  <a href="../es/guia-powerball.html"><img src="../flags/es.svg" alt="ES" class="flag"></a>
+</div>
+
+<main>
+
+  <section id="poradnik">
+    <p><a class="wstecz" href="guides.html">&#8592; All guides</a></p>
+    <h1>Powerball Analyzer guide</h1>
+<p>A tour of the app: where everything is and exactly how the results are calculated.</p>
+<div class="uwaga"><p><strong>Powerball draws are independent of each other. No method, statistic or simulation in this app increases your chance of winning. They only describe past draws.</strong></p><p>The app does not sell tickets or accept bets. Saved “bets” are just notes on your phone.</p></div>
+
+<h2>1. Finding your way around</h2>
+<ul>
+<li><strong>Balls at the top</strong> – tap to spin them: a plain random pick of 5 out of 69 and 1 out of 26.</li>
+<li><strong>“draws”</strong> – draw history since 7 October 2015. Tap a draw to compare it with history and with your bets.</li>
+<li><strong>“Update”</strong> – downloads newer draws from the internet. A red dot means the database may be missing draws since the last draw day (Monday, Wednesday, Saturday).</li>
+<li><strong>Flags</strong> – language (EN, PL, DE, FR, IT, ES). <strong>“?”</strong> – about the app.</li>
+</ul>
+<p>There are three tabs: <strong>games</strong> (bets), <strong>analysis</strong> (statistics) and <strong>simulations</strong> (tests). Most analysis screens let you choose <strong>50 / 100 / 200 / all</strong> – that is the number of most recent draws, not days.</p>
+
+<h2>2. How the statistics are calculated</h2>
+<h3>Hot / Cold</h3>
+<ul>
+<li><strong>Frequency</strong> – how many times a number was drawn in the range.</li>
+<li><strong>Weighted</strong> – newer draws count more: the newest has a weight equal to the number of draws in the range, the oldest has 1.</li>
+<li><strong>Window</strong> – only the newest third of the range.</li>
+<li><strong>Percentile</strong> – what share of numbers were drawn no more often than this one.</li>
+</ul>
+<p>Colours: red – the 10 highest numbers, orange – the next 10, blue – the bottom of the ranking (about 29 numbers). For the Powerball: 2 red, 2 orange, about 16 blue. Ties can change these counts.</p>
+<h3>Overdue numbers</h3>
+<p>The number of draws since a number last appeared, shown with its average gap. Red row: absent for at least 30% of the range, orange: 15%, green: 3% or less.</p>
+<h3>Trends, pairs, correlations</h3>
+<ul>
+<li><strong>Time trends</strong> – the last N draws against the N before them (25 / 50 / 100 / 200). A trend is rising or falling when the number’s share changed by more than 2 percentage points.</li>
+<li><strong>Number pairs</strong> – the two numbers drawn together most often.</li>
+<li><strong>Correlations</strong> – lift = (times together × number of draws) / (frequency of A × frequency of B). 1 means “as by chance”. The strongest list only includes pairs seen together at least twice.</li>
+<li><strong>Sequences</strong> – what came up in the draw right after one containing the chosen number. For comparison: by chance a given white ball appears in about 7% of draws, a given Powerball in about 4%.</li>
+<li><strong>Cross analysis</strong> – two methods (Hot, Cold, Overdue, Trends): their common numbers, plus those only in A and only in B.</li>
+</ul>
+<h3>Sums and structure</h3>
+<p><strong>Number sums</strong> – the sum of the 5 white balls in each draw: minimum, maximum, average, median, histogram and the middle 60% of draws. The theoretical average is 175. <strong>Structure analysis</strong> – odd and even (2+3 and 3+2 are the most common, about 64% together by pure chance) and the spread between the smallest and largest number.</p>
+
+<h2>3. Bets</h2>
+<h3>Hit or Miss (generator)</h3>
+<ul>
+<li><strong>RANDOM</strong> – every number has the same chance.</li>
+<li><strong>HOT</strong> – from numbers drawn more often than average; more frequent ones weigh more.</li>
+<li><strong>COLD</strong> – from numbers drawn less often than average; weight 1 / (frequency + 1).</li>
+<li><strong>OVERDUE</strong> – score = (draws since last seen + 1) / (frequency + 1); picked from the 15 highest white balls and 7 Powerballs.</li>
+<li><strong>SYNTHESIS</strong> – sets split 40% hot, 30% cold, 30% overdue.</li>
+</ul>
+<h3>Custom and favorite numbers</h3>
+<p><strong>Custom numbers</strong> – pick your own, save them or tap “Analyze” (which saves nothing). With an incomplete set you get an analysis of the paying combinations: how often those numbers came up together and separately. <strong>Favorite numbers</strong> – mark up to 4 white balls and 1 Powerball; the app fills the rest at random, from the 10 hottest or the 10 coldest (Powerball: from 5).</p>
+<h3>System play</h3>
+<p>6–10 white balls and 1 Powerball. A full system is every combination (6→6, 7→21, 8→56, 9→126, 10→252 bets). The short one takes roughly every third (8→18, 9→42, 10→84) and <strong>guarantees no matches</strong>.</p>
+<h3>Stat. broker</h3>
+<p>The app ranks the numbers, then takes 3 from places 1–15, one from places 16–30 and one from the rest. The Powerball is one of the 5 most frequent.</p>
+<ul>
+<li><strong>Safe</strong> – frequency.</li>
+<li><strong>Balanced</strong> – frequency × 0.85 (top 10), × 1.10 (places 11–25), × 1 (rest).</li>
+<li><strong>Aggressive</strong> – draws since last seen × 4 − frequency × 0.7.</li>
+<li><strong>Predictive</strong> – frequency × 2.5 + 80 / (draws since last seen + 1) + 30 / (average gap + 1).</li>
+<li><strong>Random Forest</strong> – a vote of 5 simple rankings (windows of 50, 100 and 200; frequency and overdue). It is not a trained random forest.</li>
+</ul>
+<h3>My bets and Sent bets</h3>
+<p>Saved bets can be analysed, deleted and marked as bought (they move to “Sent bets”). Long-press a bet to select several and build a new one. The app warns about duplicates.</p>
+<h3>Ticket scanner</h3>
+<ol>
+<li>Open “Ticket scanner” and choose <strong>“Scan with camera”</strong> or <strong>“From gallery”</strong>.</li>
+<li>Fit the whole ticket in view: numbers and draw date. Hold steady, in good light.</li>
+<li>The picture is read <strong>on your phone</strong>; it is not sent or saved. The bet is saved to “Sent bets” by itself once several frames in a row give the same reading.</li>
+<li><strong>Always check the numbers against your ticket.</strong> You can correct them by hand.</li>
+</ol>
+
+<h2>4. Simulations</h2>
+<ul>
+<li><strong>Historical test</strong> – how many times a saved bet would have hit each prize tier in the whole history.</li>
+<li><strong>Monte Carlo</strong> – 1,000, 10,000 or 100,000 completely random draws against your bet. Every bet has the same chances; differences are luck.</li>
+<li><strong>Predictive analysis</strong> – a small neural network (190 inputs, 40 neurons, 95 outputs) trained from scratch each time, so results vary. The “score” is not a probability.</li>
+<li><strong>Backtest</strong> – Hot, Cold, Overdue, Scoring (0.45 frequency + 0.30 recency + 0.25 trend) and Neural checked on older draws. Points are a comparison scale, not money.</li>
+<li><strong>Backtest vs random</strong> – the methods against 1,000 simulated players picking blindly; the 50th percentile is exactly pure chance.</li>
+</ul>
+
+<h2>5. Prize tiers and odds</h2>
+<p>“5+1” means 5 white balls plus the Powerball.</p>
+<table class="wyniki"><thead><tr><th>Prize tier</th><th>Chance per bet</th></tr></thead><tbody>
+<tr><td>5+1 (jackpot)</td><td>1 in 292,201,338</td></tr>
+<tr><td>5+0</td><td>1 in 11,688,054</td></tr>
+<tr><td>4+1</td><td>1 in 913,129</td></tr>
+<tr><td>4+0</td><td>1 in 36,525</td></tr>
+<tr><td>3+1</td><td>1 in 14,494</td></tr>
+<tr><td>3+0</td><td>1 in 580</td></tr>
+<tr><td>2+1</td><td>1 in 701</td></tr>
+<tr><td>1+1</td><td>1 in 92</td></tr>
+<tr><td>0+1</td><td>1 in 38</td></tr>
+</tbody></table>
+<p>The chance of winning any prize with one bet is about 1 in 25. Prize amounts are set by the lottery – the app does not show them.</p>
+
+<h2>6. Frequently asked questions</h2>
+<p><strong>Does any method improve my chances?</strong> No. Every combination has the same chance.</p>
+<p><strong>What does the app cost?</strong> It is currently free and has no ads.</p>
+<p><strong>Does it work offline?</strong> Yes. The internet is only needed to download newer draws.</p>
+<div class="uwaga"><p><strong>Remember: draws are independent and no method increases your chance of winning. Play responsibly and only for fun.</strong></p></div>
+
+  </section>
+
+</main>
+
+<footer>
+  Contact: <a href="mailto:kontakt@gryliczbowe.com">kontakt@gryliczbowe.com</a><br>
+  &copy; 2026 Gry Liczbowe &middot; kazekzak
+</footer>
+
+<script data-goatcounter="https://gryliczbowe.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
