@@ -26,6 +26,21 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Przelicz strony ze statystykami z CSV w repozytorium
+        run: |
+          python3 update_duzylotek_stats.py
+
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add duzylotek-statystyki.html duzylotek-wyniki.html
+          if git diff --cached --quiet; then
+            echo "Strony aktualne - bez zmian"
+          else
+            git commit -m "Odswiezenie statystyk Duzy Lotek $(date +%Y-%m-%d)"
+            git push
+            echo "Strony odswiezone!"
+          fi
+
       - name: Czekaj na nowe dane (co 1 min, do 3 godzin; z harmonogramu tylko jedno sprawdzenie)
         id: czekaj
         run: |
@@ -57,9 +72,13 @@ jobs:
         if: steps.czekaj.outputs.nowe == 'true'
         run: |
           mv duzylotek_nowy.csv duzylotek.csv
+
+          echo "Przeliczam statystyki na stronach HTML..."
+          python3 update_duzylotek_stats.py
+
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add duzylotek.csv
+          git add duzylotek.csv duzylotek-statystyki.html duzylotek-wyniki.html
           git commit -m "Aktualizacja wynikow Duzy Lotek $(date +%Y-%m-%d)"
           git push
           echo "Zaktualizowano!"
