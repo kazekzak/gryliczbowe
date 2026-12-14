@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Du&#380;y Lotek (Lotto) &#8211; analiza, statystyki i generator liczb</title>
-<meta name="description" content="Analiza statystyczna Duzego Lotka / Lotto (6 z 49) — gorace i zimne liczby, liczby zaległe, generator zakladow, symulacje. Ten sam sprawdzony silnik co EuroJackpot.">
+<title>Duży Lotek Analiza &#8211; statystyki i generator liczb Lotto (Android)</title>
+<meta name="description" content="Analiza statystyczna Dużego Lotka / Lotto (6 z 49) — gorące i zimne liczby, trendy, generator zakładów, symulacje, skaner kuponu. Aplikacja na Androida z historią losowań od 1957 roku, działa offline.">
 <link rel="canonical" href="https://gryliczbowe.com/duzylotek.html">
 <link rel="alternate" hreflang="pl" href="https://gryliczbowe.com/duzylotek.html">
 <link rel="alternate" hreflang="en" href="https://gryliczbowe.com/en/duzylotek.html">
@@ -12,8 +12,8 @@
 <link rel="alternate" hreflang="fr" href="https://gryliczbowe.com/fr/duzylotek.html">
 <link rel="alternate" hreflang="it" href="https://gryliczbowe.com/it/duzylotek.html">
 <link rel="alternate" hreflang="x-default" href="https://gryliczbowe.com/duzylotek.html">
-<meta property="og:title" content="Duzy Lotek (Lotto) Analiza — statystyki i generator zakladow">
-<meta property="og:description" content="Gorace i zimne liczby, liczby zaległe, generator zakladow, symulacje dla Duzego Lotka (Lotto).">
+<meta property="og:title" content="Duży Lotek Analiza — statystyki i generator zakładów">
+<meta property="og:description" content="Gorące i zimne liczby, trendy, generator zakładów, symulacje dla Dużego Lotka (Lotto).">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gryliczbowe.com/duzylotek.html">
 <link rel="stylesheet" href="wspolne.css">
@@ -29,6 +29,8 @@
   <a href="index.html">Strona g&#322;&oacute;wna</a>
   <a href="eurojackpot.html">EuroJackpot</a>
   <a href="poradnik.html">Poradniki</a>
+  <a href="eurojackpot-statystyki.html">Statystyki</a>
+  <a href="eurojackpot-wyniki.html">Wyniki</a>
   <a href="duzylotek.html" class="aktywny">Du&#380;y Lotek</a>
   <a href="powerball.html">Powerball</a>
   <a href="eurojackcoin.html">EuroJackCoin</a>
@@ -45,64 +47,93 @@
 <main>
 
   <section id="duzylotek">
-    <h1>Du&#380;y Lotek (Lotto) &#8211; analiza, statystyki i generator liczb</h1>
+    <h1>Duży Lotek Analiza &#8211; statystyki, generator liczb i analiza Lotto</h1>
     <p>
-      Aplikacja mobilna do analizy statystycznej loterii Du&#380;y Lotek, popularnie zwanej Lotto (6 z 49),
-      budowana na tym samym silniku analitycznym co EurojackpotApp.
+      Zaawansowana aplikacja mobilna na Androida do analizy statystycznej loterii Duży Lotek, czyli Lotto (6 z 49).
+      Zawiera bazę ponad 7000 historycznych losowań od 1957 roku (z możliwością aktualizacji) i działa w trybie offline.
+      Za darmo i bez reklam.
     </p>
-    <span class="badge-stub">&#128679; Wkr&#243;tce</span>
+
+    <h3>&#128202; Analiza statystyczna</h3>
+    <ul>
+      <li>Liczby gorące i zimne — 4 metody obliczania: częstotliwość, ważona, okno czasowe, percentyl</li>
+      <li>Liczby zaległe — najdłużej nieobecne w losowaniach</li>
+      <li>Trendy — liczby zyskujące i tracące popularność</li>
+      <li>Następstwa — co pada po wybranej liczbie</li>
+      <li>Korelacje — pary liczb występujących razem</li>
+      <li>Analiza krzyżowa — zestaw dowolne dwie metody analizy naraz</li>
+      <li>Pary, sumy, struktury parzystości, sieć neuronowa</li>
+    </ul>
+
+    <h3>&#127918; Generowanie zakładów</h3>
+    <ul>
+      <li>Strategie: Gorące, Zimne, Zaległe, Synteza, Losowy</li>
+      <li>System pełny i skrócony (od 6 do 10 liczb, kombinacje C(n,6))</li>
+      <li>Pewniaki — wymuś ulubione liczby</li>
+      <li>Własne liczby — wpisz ręcznie i sprawdź, jak padały w historii</li>
+      <li>Broker Statystyczny — 5 profili: bezpieczny, zrównoważony, agresywny, predykcyjny i <strong>Random Forest</strong> (głosowanie kilku niezależnych metod)</li>
+    </ul>
+
+    <h3>&#128300; Symulacje</h3>
+    <ul>
+      <li>Monte Carlo — symulacja do 100 000 losowań</li>
+      <li>Backtest — historyczna ocena skuteczności metod, z dokładnym dostrajaniem zakresu losowań</li>
+      <li>Backtest vs losowi gracze — czy metoda bije przypadek: porównanie z tysiącem losowych graczy na całej historii</li>
+      <li>Analiza predyktywna — sieć neuronowa trenowana w telefonie</li>
+    </ul>
+
+    <h3>&#128203; Zarządzanie zakładami</h3>
+    <ul>
+      <li>Zapis, historia i porównanie zakładów</li>
+      <li>Wysłane zakłady — kupione losy i porównanie z losowaniami</li>
+      <li>Skaner kuponu — skieruj aparat na kupon Lotto, a zakład zapisze się sam (odczyt na telefonie, obraz nie jest wysyłany)</li>
+      <li>Test historyczny — sprawdź, ile byłoby trafień w przeszłości</li>
+      <li>Historia losowań Lotto od 1957 roku</li>
+    </ul>
+
+    <p><strong>Pamiętaj:</strong> losowania są od siebie niezależne. Żadna metoda nie zwiększa szansy na wygraną, a statystyki to tylko historia. Aplikacja nie sprzedaje losów i nie jest powiązana z Totalizatorem Sportowym.</p>
+
+    <a class="badge" href="duzylotek-poradnik.html">&#128214; Poradnik</a>
+    <span class="badge-stub" style="margin-left:12px;">&#128679; Wkrótce w Google Play</span>
   </section>
 
   <section id="prywatnosc">
-    <h2>Polityka prywatno&#347;ci</h2>
-    <p>Data ostatniej aktualizacji: 11 sierpnia 2026 r.</p>
+    <h2>Polityka prywatności</h2>
+    <p>Data ostatniej aktualizacji: 14 grudnia 2026 r.</p>
 
-    <h3>1. Zbieranie danych</h3>
+    <h3>1. Twoje dane</h3>
     <p>
-      Aplikacja <strong>Du&#380;y Lotek Analiza</strong> nie zbiera, nie przetwarza ani nie przesy&#322;a
-      &#380;adnych danych osobowych u&#380;ytkownika na zewn&#281;trzne serwery.
+      Aplikacja <strong>Duży Lotek Analiza</strong> nie wymaga konta i nie wysyła Twoich danych osobowych
+      na nasze serwery. Zapisane zakłady, analizy i ustawienia są przechowywane na Twoim urządzeniu
+      i znikają po odinstalowaniu aplikacji. Jeśli masz włączoną kopię zapasową Androida, system może
+      zapisać je w kopii na Twoim koncie Google.
     </p>
 
-    <h3>2. Dane przechowywane lokalnie</h3>
-    <p>Wszystkie dane s&#261; przechowywane wy&#322;&#261;cznie na urz&#261;dzeniu u&#380;ytkownika:</p>
+    <h3>2. Reklamy i płatności</h3>
+    <p>Aplikacja jest darmowa. Nie ma reklam ani zakupów w aplikacji.</p>
+
+    <h3>3. Aktualizacja bazy</h3>
+    <p>
+      Aktualizacja bazy losowań, uruchamiana przyciskiem, pobiera plik z wynikami z serwera w internecie;
+      jak każda strona internetowa, taki serwer widzi wtedy adres IP.
+    </p>
+
+    <h3>4. Skaner kuponu (aparat)</h3>
+    <p>
+      Skaner kuponu używa aparatu wyłącznie do odczytania liczb i daty losowania z kuponu. Obraz jest analizowany na Twoim telefonie &#8211; nie jest wysyłany ani zapisywany. Do odczytu służy biblioteka Google ML Kit, która może przesyłać do Google dane techniczne o urządzeniu i o swoim działaniu, zgodnie z
+      <a href="https://policies.google.com/privacy" style="color:#CE93D8;">polityką prywatności Google</a>.
+      Zgodę na aparat możesz w każdej chwili cofnąć w ustawieniach telefonu; wtedy możesz wczytać zdjęcie kuponu z galerii.
+    </p>
+
+    <h3>5. Uprawnienia</h3>
     <ul>
-      <li>Zapisane zak&#322;ady i typy liczbowe</li>
-      <li>Baza historycznych losowan Du&#380;ego Lotka</li>
-      <li>Ustawienia aplikacji</li>
-    </ul>
-    <p>Odinstalowanie aplikacji trwale usuwa wszystkie te dane.</p>
-
-    <h3>3. Aktualizacja bazy losowan (funkcja Premium)</h3>
-    <p>
-      Funkcja aktualizacji bazy danych pobiera plik CSV z wynikami losowan z publicznego
-      &#378;r&#243;d&#322;a internetowego. Po&#322;&#261;czenie nawi&#261;zywane jest wy&#322;&#261;cznie na &#380;&#261;danie u&#380;ytkownika.
-      Nie s&#261; zbierane &#380;adne dane identyfikuj&#261;ce u&#380;ytkownika podczas tego po&#322;&#261;czenia.
-    </p>
-
-    <h3>4. Zakupy w aplikacji</h3>
-    <p>
-      Zakup subskrypcji Premium jest obs&#322;ugiwany przez Google Play.
-      Aplikacja nie przetwarza ani nie przechowuje danych p&#322;atno&#347;ci.
-      Zasady prywatno&#347;ci Google Play dost&#281;pne s&#261; pod adresem:
-      <a href="https://policies.google.com/privacy" style="color:#CE93D8;">policies.google.com/privacy</a>
-    </p>
-
-    <h3>5. Uprawnienia aplikacji</h3>
-    <ul>
-      <li><strong>INTERNET</strong> — wy&#322;&#261;cznie do aktualizacji bazy losowan (Premium)</li>
+      <li><strong>INTERNET</strong> — aktualizacja bazy losowań i biblioteka ML Kit</li>
+      <li><strong>APARAT</strong> — skaner kuponu</li>
     </ul>
 
-    <h3>6. Planowane zmiany (reklamy)</h3>
+    <h3>6. Kontakt</h3>
     <p>
-      W kolejnej aktualizacji planujemy wprowadzi&#263; reklamy (Google AdMob) w bezp&#322;atnej
-      wersji aplikacji. Gdy to nast&#261;pi, ta polityka prywatno&#347;ci zostanie zaktualizowana
-      i b&#281;dzie okre&#347;la&#263; jakie dane (np. identyfikator reklamowy urz&#261;dzenia) b&#281;d&#261;
-      wtedy przetwarzane przez Google AdMob.
-    </p>
-
-    <h3>7. Kontakt</h3>
-    <p>
-      W sprawie polityki prywatno&#347;ci: <a href="mailto:kontakt@gryliczbowe.com" style="color:#CE93D8;">kontakt@gryliczbowe.com</a>
+      W sprawie polityki prywatności: <a href="mailto:kontakt@gryliczbowe.com" style="color:#CE93D8;">kontakt@gryliczbowe.com</a>
     </p>
   </section>
 
