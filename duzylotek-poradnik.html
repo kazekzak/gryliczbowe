@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poradnik Duży Lotek Analiza &#183; Gry Liczbowe</title>
+<meta name="description" content="Jak korzystać z aplikacji Duży Lotek Analiza: menu GRY, ANALIZA i SYMULACJE, jak liczone są statystyki, zakłady i skaner kuponu Lotto (6 z 49).">
+<link rel="canonical" href="https://gryliczbowe.com/duzylotek-poradnik.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Poradnik Duży Lotek Analiza · Gry Liczbowe">
+<meta property="og:description" content="Jak korzystać z aplikacji Duży Lotek Analiza: menu, statystyki, zakłady i skaner kuponu.">
+<meta property="og:url" content="https://gryliczbowe.com/duzylotek-poradnik.html">
+<link rel="stylesheet" href="wspolne.css">
+<style>
+  .uwaga { background:#fff8e1; border:1px solid #f9a825; border-radius:8px; padding:12px 16px; color:#4e3b00; }
+  .spis a { text-decoration:none; }
+  a.wstecz { display:inline-block; margin-bottom:8px; text-decoration:none; }
+  ol li { margin-bottom:8px; }
+  section h3 { margin-top:20px; }
+  table.wyniki td { white-space:normal; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><a href="index.html">&#127922; Gry Liczbowe</a></div>
+  <p>Analiza i statystyki dla gier liczbowych</p>
+</header>
+
+<nav>
+  <a href="index.html">Strona główna</a>
+  <a href="eurojackpot.html">Eurojackpot</a>
+  <a href="poradnik.html" class="aktywny">Poradnik</a>
+  <a href="eurojackpot-statystyki.html">Statystyki</a>
+  <a href="eurojackpot-wyniki.html">Wyniki</a>
+  <a href="duzylotek.html">Duży Lotek</a>
+  <a href="powerball.html">Powerball</a>
+  <a href="eurojackcoin.html">EuroJackCoin</a>
+</nav>
+
+<main>
+<section id="poradnik">
+
+  <a class="wstecz" href="poradnik.html">&#8592; Wszystkie poradniki</a>
+  <h1>Poradnik: Duży Lotek Analiza</h1>
+  <p>Duży Lotek Analiza to aplikacja na Androida do analizy wyników loterii Lotto (6 liczb z 49). Zawiera historię losowań od 27 stycznia 1957 roku, liczy z niej statystyki i pozwala układać oraz sprawdzać zakłady. Jest po polsku, za darmo i bez reklam. Ten poradnik opisuje, jak się po niej poruszać i skąd biorą się liczby na ekranach.</p>
+
+  <div class="uwaga"><strong>Zanim zaczniesz:</strong> losowania są od siebie niezależne i każde sześć liczb ma w każdym losowaniu taką samą szansę. <strong>Żadna metoda, strategia ani analiza nie zwiększa szansy na wygraną</strong> – statystyki to tylko historia. Aplikacja nie sprzedaje losów i nie jest powiązana z Totalizatorem Sportowym; zapisane w niej zakłady to notatki w Twoim telefonie.</div>
+
+  <p class="spis"><strong>Spis treści:</strong> <a href="#nawigacja">Poruszanie się</a> · <a href="#statystyki">Jak liczone są statystyki</a> · <a href="#zaklady">Zakłady i skaner</a> · <a href="#symulacje">Symulacje</a> · <a href="#kategorie">Szanse na trafienie</a> · <a href="#faq">Częste pytania</a></p>
+
+  <h2 id="nawigacja">1. Jak poruszać się po aplikacji</h2>
+  <p>Na ekranie głównym są trzy zakładki menu i kilka przycisków:</p>
+  <ul>
+    <li><strong>GRY</strong> – Chybił Trafił, Własne liczby, Pewniaki, Gra systemem, Broker stat., Moje zakłady, Wysłane zakłady, Skaner kuponu.</li>
+    <li><strong>ANALIZA</strong> – Gorące / Zimne, Pary liczb, Liczby zaległe, Trendy czasowe, Analiza struktury, Korelacje, Sumy liczb, Następstwa, Analiza krzyżowa.</li>
+    <li><strong>SYMULACJE</strong> – Test historyczny, Monte Carlo, Analiza predyktywna, Backtest, Kontra przypadek.</li>
+    <li><strong>losowania</strong> – historia wszystkich losowań; dotknij losowania, aby zobaczyć szczegóły i porównać z nim swoje zakłady.</li>
+    <li><strong>aktualizuj</strong> – pobiera nowe losowania z internetu. Plakietka na przycisku oznacza, że w bazie może brakować najnowszych wyników.</li>
+    <li><strong>?</strong> (lewy górny róg) – wersja aplikacji, opis i link do tego poradnika.</li>
+  </ul>
+  <p>Aplikacja działa bez internetu, na bazie zapisanej w telefonie. Internet jest potrzebny do pobrania nowych losowań (odbywają się we wtorki, czwartki i soboty). Po pierwszej instalacji wczytywanie bazy może potrwać kilkadziesiąt sekund.</p>
+
+  <h2 id="statystyki">2. Jak liczone są statystyki</h2>
+  <p>Na ekranach analizy wybierasz, z ilu ostatnich losowań liczyć (np. 50, 100, 200 albo wszystkie). Inny zakres daje zwykle inne wyniki. Z większości ekranów można wybrać 6 liczb i od razu zapisać je jako zakład.</p>
+
+  <h3>Gorące / Zimne</h3>
+  <p>Ranking 49 liczb według jednej z czterech metod: <strong>Częstotliwość</strong> (ile razy liczba padła), <strong>Ważona</strong> (nowsze losowania ważą więcej), <strong>Okno</strong> (ile razy padła w najnowszej jednej trzeciej zakresu) i <strong>Percentyl</strong> (jaka część liczb padała nie częściej niż ta). Kolory pokazują, gdzie liczba stoi w rankingu: czerwone i pomarańczowe na górze, niebieskie na dole.</p>
+
+  <h3>Pary liczb</h3>
+  <p>Najczęściej powtarzające się pary (top 20, 50 lub 100) wraz z procentem losowań, w których padły razem.</p>
+
+  <h3>Liczby zaległe</h3>
+  <p>Liczby uporządkowane od najdłużej nieobecnej: ile losowań temu padła, kiedy to było i co ile losowań przeciętnie się pojawiała. Długa nieobecność nie oznacza, że liczba „musi” teraz paść.</p>
+
+  <h3>Trendy czasowe</h3>
+  <p>Porównanie ostatnich 25, 50, 100 lub 200 losowań z taką samą liczbą wcześniejszych. Liczba jest „rosnąca”, gdy udział jej wystąpień wzrósł o więcej niż 2 punkty procentowe, „malejąca” – gdy o tyle spadł, a w pozostałych przypadkach „stabilna”.</p>
+
+  <h3>Analiza struktury i Sumy liczb</h3>
+  <p>Struktura pokazuje, ile losowań miało dany podział na liczby parzyste i nieparzyste oraz jaki był rozstaw (różnica między największą a najmniejszą liczbą). Sumy liczb to rozkład sum sześciu wylosowanych liczb: średnia, mediana, najczęstsze sumy i przedział, w którym mieści się większość losowań.</p>
+
+  <h3>Korelacje</h3>
+  <p>Miara <em>lift</em> porównuje, jak często dwie liczby padły razem, z tym, czego można się spodziewać przy czystym przypadku (z poprawką na losowanie 6 z 49). Wartość 1 oznacza dokładnie przypadek, powyżej 1 – częściej, poniżej 1 – rzadziej. Przy krótkim zakresie duże odchylenia są zwykle dziełem przypadku.</p>
+
+  <h3>Następstwa i Analiza krzyżowa</h3>
+  <p>Następstwa: wybierasz liczbę i widzisz, które liczby najczęściej padały w losowaniu następującym po niej. Analiza krzyżowa: łączysz dwie z pięciu analiz (Gorące, Zimne, Zaległe, Trendy w górę, Trendy w dół) i widzisz liczby wspólne oraz pasujące tylko do jednej z nich.</p>
+
+  <h2 id="zaklady">3. Zakłady i skaner</h2>
+  <ul>
+    <li><strong>Chybił Trafił</strong> – generuje 1, 3, 5, 10 lub 20 zestawów w jednym z pięciu trybów: <em>Losowy</em> (każda liczba tak samo), <em>Gorące</em> (z liczb padających częściej niż średnio), <em>Zimne</em> (z padających rzadziej), <em>Zaległe</em> (z liczb dawno niewidzianych w stosunku do ich częstości) i <em>Synteza</em> (mieszanka trzech ostatnich).</li>
+    <li><strong>Własne liczby</strong> – wybierasz 6 liczb i zapisujesz. Przycisk <em>Analizuj</em> pokazuje, ile razy Twoje liczby i ich trójki, czwórki oraz piątki padały w historii; taką analizę można zapisać.</li>
+    <li><strong>Pewniaki</strong> – zaznaczasz do 5 liczb, które mają być w każdym zakładzie, a resztę aplikacja dobiera losowo albo z gorących lub zimnych.</li>
+    <li><strong>Gra systemem</strong> – wybierasz od 6 do 10 liczb. System <em>pełny</em> tworzy wszystkie kombinacje po 6 (np. z 8 liczb 28 zakładów, z 10 liczb 210). System <em>skrócony</em> bierze tylko część tych kombinacji (około jednej trzeciej, nie mniej niż tyle, ile wybrano liczb), więc <strong>nie gwarantuje trafień</strong>.</li>
+    <li><strong>Broker stat.</strong> – pięć trybów układania zakładów ze statystyk: Bezpieczny, Zrównoważony, Agresywny, Predykcyjny i Random Forest (pięć prostych „drzew” głosuje na liczby). Procent przy Random Forest to udział drzew, które wskazały liczbę, a nie szansa jej wylosowania.</li>
+    <li><strong>Moje zakłady</strong> – zapisane zakłady. Dotknij zakładu, aby zobaczyć jego trafienia w historii. Zaznaczone zakłady można usunąć albo ułożyć z nich nowy.</li>
+    <li><strong>Wysłane zakłady</strong> – zakłady, które oznaczysz jako kupione losy.</li>
+    <li><strong>Skaner kuponu</strong> – skierujesz aparat na kupon Lotto (albo wskażesz zdjęcie z galerii), a aplikacja odczyta liczby i zapisze je w Wysłanych. Odczyt odbywa się na telefonie; obraz nie jest nigdzie wysyłany ani zapisywany. <strong>Zawsze porównaj odczytane liczby z kuponem.</strong> Zakłady systemowe nie są obsługiwane.</li>
+  </ul>
+
+  <h2 id="symulacje">4. Symulacje</h2>
+  <ul>
+    <li><strong>Test historyczny</strong> – jak Twoje zapisane zakłady wypadłyby w dawnych losowaniach.</li>
+    <li><strong>Monte Carlo</strong> – losuje 1000, 10 000 lub 100 000 razy i liczy, jak często wybrany zakład by trafił.</li>
+    <li><strong>Analiza predyktywna</strong> – mała sieć neuronowa trenowana w telefonie na historii z wybranego zakresu. Jej wynik to punktacja liczb, <strong>nie prawdopodobieństwo</strong>.</li>
+    <li><strong>Backtest</strong> – sprawdza metody (Gorące, Zimne, Zaległe, Scoring i sieć neuronową) na dawnych losowaniach: przed każdym losowaniem testowym metoda widzi tylko to, co było wcześniej. Ranking przyznaje punkty za trafienia. Liczenie z siecią neuronową może trwać długo.</li>
+    <li><strong>Kontra przypadek</strong> – porównuje metody z 1000 symulowanych graczy, którzy typują losowo. Wynik w granicach przypadku to rzecz normalna.</li>
+  </ul>
+
+  <h2 id="kategorie">5. Szanse na trafienie (jeden zakład)</h2>
+  <table class="wyniki">
+    <tr><th>Trafione liczby</th><th>Szansa</th></tr>
+    <tr><td>6 z 6</td><td>1 na 13 983 816</td></tr>
+    <tr><td>5 z 6</td><td>1 na 54 201</td></tr>
+    <tr><td>4 z 6</td><td>1 na 1032</td></tr>
+    <tr><td>3 z 6</td><td>1 na 57</td></tr>
+  </table>
+  <p>Te szanse są takie same dla każdego zestawu sześciu liczb, niezależnie od tego, jak został wybrany. Wysokość wygranych ustala organizator loterii.</p>
+
+  <h2 id="faq">6. Najczęstsze pytania</h2>
+  <p><strong>Czy aplikacja przewidzi wynik?</strong><br>Nie. Losowania są niezależne i przeszłe wyniki nic nie mówią o następnym.</p>
+  <p><strong>Czy przez aplikację można kupić los?</strong><br>Nie. Los kupuje się w kolekturze lub w oficjalnej usłudze organizatora.</p>
+  <p><strong>Dlaczego brakuje ostatniego losowania?</strong><br>Naciśnij „aktualizuj” na ekranie głównym; potrzebny jest internet.</p>
+  <p><strong>Czy coś jest płatne?</strong><br>Nie. Aplikacja jest darmowa i nie ma reklam.</p>
+
+  <div class="uwaga"><strong>Pamiętaj:</strong> to narzędzie statystyczne, nie sposób na wygraną. Losowania są niezależne, żadna metoda nie zwiększa szansy, a statystyki to tylko historia. Graj odpowiedzialnie i tylko jeśli masz ukończone 18 lat.</div>
+
+</section>
+</main>
+
+<footer>
+  Kontakt: <a href="mailto:kontakt@gryliczbowe.com">kontakt@gryliczbowe.com</a><br>&copy; 2026 Gry Liczbowe &middot; kazekzak
+</footer>
+
+<script data-goatcounter="https://gryliczbowe.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
