@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Du&#380;y Lotek (Lotto Polen) &#8211; Analyse, Statistik und Zahlengenerator</title>
-<meta name="description" content="Statistische Analyse von Du&#380;y Lotek / Lotto (6 aus 49) — hei&#223;e und kalte Zahlen, &#252;berf&#228;llige Zahlen, Tippgenerator, Simulationen. Dieselbe bew&#228;hrte Engine wie EuroJackpot.">
+<title>Duży Lotek Analiza &#8211; Lotto-Statistik und Zahlengenerator (Android)</title>
+<meta name="description" content="Statistische Analyse von Duży Lotek / Lotto Polen (6 aus 49) — heiße und kalte Zahlen, Trends, Tippgenerator, Simulationen, Spielschein-Scanner. Android-App mit Ziehungshistorie seit 1957, funktioniert offline.">
 <link rel="canonical" href="https://gryliczbowe.com/de/duzylotek.html">
 <link rel="alternate" hreflang="pl" href="https://gryliczbowe.com/duzylotek.html">
 <link rel="alternate" hreflang="en" href="https://gryliczbowe.com/en/duzylotek.html">
@@ -13,7 +13,7 @@
 <link rel="alternate" hreflang="it" href="https://gryliczbowe.com/it/duzylotek.html">
 <link rel="alternate" hreflang="x-default" href="https://gryliczbowe.com/duzylotek.html">
 <meta property="og:title" content="Du&#380;y Lotek (Lotto) Analyse — Statistik und Tippgenerator">
-<meta property="og:description" content="Hei&#223;e und kalte Zahlen, &#252;berf&#228;llige Zahlen, Tippgenerator, Simulationen f&#252;r Du&#380;y Lotek.">
+<meta property="og:description" content="Heiße und kalte Zahlen, Trends, Tippgenerator, Simulationen für das polnische Lotto (Duży Lotek).">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gryliczbowe.com/de/duzylotek.html">
 <link rel="stylesheet" href="../wspolne.css">
@@ -29,6 +29,8 @@
   <a href="index.html">Startseite</a>
   <a href="eurojackpot.html">EuroJackpot</a>
   <a href="anleitungen.html">Anleitungen</a>
+  <a href="eurojackpot-statistiken.html">Statistik</a>
+  <a href="eurojackpot-ergebnisse.html">Ergebnisse</a>
   <a href="duzylotek.html" class="aktywny">Du&#380;y Lotek</a>
   <a href="powerball.html">Powerball</a>
   <a href="eurojackcoin.html">EuroJackCoin</a>
@@ -45,64 +47,78 @@
 <main>
 
   <section id="duzylotek">
-    <h1>Du&#380;y Lotek (Lotto Polen) &#8211; Analyse, Statistik und Zahlengenerator</h1>
+    <h1>Duży Lotek Analiza &#8211; Statistik, Zahlengenerator und Lotto-Analyse</h1>
     <p>
-      Eine mobile App zur statistischen Analyse der Lotterie Du&#380;y Lotek, umgangssprachlich Lotto
-      genannt (6 aus 49), aufgebaut auf derselben Analyse-Engine wie EurojackpotApp.
+      Eine fortschrittliche Android-App zur statistischen Analyse von Duży Lotek, dem polnischen Lotto (6 aus 49). Enthält eine Datenbank mit über 7.000 historischen Ziehungen (aktualisierbar) und funktioniert offline.
     </p>
-    <span class="badge-stub">&#128679; Demn&#228;chst</span>
+    <p><em>Die App sowie die Seiten mit Statistik, Ergebnissen und Anleitung gibt es nur auf Polnisch.</em></p>
+
+    <h3>&#128202; Statistische Analyse</h3>
+    <ul>
+      <li>Heiße und kalte Zahlen — 4 Berechnungsmethoden: Häufigkeit, gewichtet, Zeitfenster, Perzentil</li>
+      <li>Überfällige Zahlen — die am längsten nicht gezogenen Zahlen</li>
+      <li>Trends — Zahlen, die an Popularität gewinnen oder verlieren</li>
+      <li>Nachfolger — Analyse der Zahl, die nach einer bestimmten Zahl gezogen wird</li>
+      <li>Korrelationen — Zahlenpaare, die gemeinsam auftreten</li>
+      <li>Kreuzanalyse — kombiniere beliebige zwei Analysemethoden gleichzeitig</li>
+      <li>Summen, Paritätsstrukturen, neuronales Netz</li>
+    </ul>
+
+    <h3>&#127918; Tipp-Generierung</h3>
+    <ul>
+      <li>Strategien: Heiß, Kalt, Überfällig, Synthese, Zufällig</li>
+      <li>Voll- und Verkürztes System (C(n,6)-Kombinationen)</li>
+      <li>Garantierte Zahlen — erzwinge deine Lieblingszahlen</li>
+      <li>Eigene Zahlen — manuell eingeben</li>
+      <li>Statistischer Broker — 5 Profile: sicher, ausgewogen, aggressiv, prädiktiv und <strong>Random Forest</strong> (Abstimmung mehrerer unabhängiger Methoden)</li>
+    </ul>
+
+    <h3>&#128300; Simulationen</h3>
+    <ul>
+      <li>Monte Carlo — Simulation von bis zu 100.000 Ziehungen</li>
+      <li>Backtest — historische Bewertung der Methodenwirksamkeit, mit präziser Bereichseinstellung</li>
+      <li>Backtest gegen Zufallsspieler — schlägt eine Methode den Zufall: Vergleich mit tausend Zufallsspielern über die gesamte Historie</li>
+      <li>KI-Scoring — Vorhersage mit gewichteten Faktoren</li>
+    </ul>
+
+    <h3>&#128203; Tippverwaltung</h3>
+    <ul>
+      <li>Speichern, Verlauf und Vergleich von Tipps</li>
+      <li>Gesendete Tipps — gekaufte Scheine und Vergleich mit den Ziehungen</li>
+      <li>Spielschein-Scanner — Kamera auf den Lotto-Schein richten, der Tipp wird automatisch gespeichert (Lesen auf dem Handy, das Bild wird nicht gesendet)</li>
+      <li>Historischer Test — prüfe, wie viele Treffer du in der Vergangenheit gehabt hättest</li>
+      <li>Verlauf von 7.000+ Lotto-Ziehungen</li>
+    </ul>
+
+    <p><strong>Bitte beachten:</strong> Die Ziehungen sind voneinander unabhängig. Keine Methode erhöht die Gewinnchance, und Statistik ist nur Vergangenheit. Die App verkauft keine Spielscheine und steht in keiner Verbindung zu Totalizator Sportowy.</p>
+
+    <a class="badge" href="../duzylotek-statystyki.html">&#128293; Statistik: heiße und kalte Zahlen</a>
+    <a class="badge" href="../duzylotek-wyniki.html" style="margin-left:12px;">&#128202; Aktuelle Ergebnisse</a>
+    <a class="badge" href="../duzylotek-poradnik.html" style="margin-left:12px;">&#128214; Anleitung</a>
+    <a class="badge" href="https://play.google.com/store/apps/details?id=com.duzylotek.app" style="margin-left:12px;">&#128241; Bei Google Play herunterladen</a>
   </section>
 
   <section id="prywatnosc">
-    <h2>Datenschutzerkl&#228;rung</h2>
-    <p>Letzte Aktualisierung: 11. August 2026</p>
+    <h2>Datenschutzerklärung</h2>
+    <p>Zuletzt aktualisiert: 14. Dezember 2026</p>
 
-    <h3>1. Datenerfassung</h3>
-    <p>
-      Die App <strong>Du&#380;y Lotek Analyse</strong> sammelt, verarbeitet oder &#252;bertr&#228;gt keine
-      personenbezogenen Daten des Nutzers an externe Server.
-    </p>
+    <h3>1. Ihre Daten</h3>
+    <p>Die App <strong>Duży Lotek Analiza</strong> benötigt kein Konto und sendet Ihre personenbezogenen Daten nicht an unsere Server. Gespeicherte Tipps, Analysen und Einstellungen liegen auf Ihrem Gerät und werden bei der Deinstallation der App gelöscht. Ist die Android-Sicherung aktiviert, kann das System sie in einer Sicherung in Ihrem Google-Konto speichern.</p>
 
-    <h3>2. Lokal gespeicherte Daten</h3>
-    <p>Alle Daten werden ausschlie&#223;lich auf dem Ger&#228;t des Nutzers gespeichert:</p>
-    <ul>
-      <li>Gespeicherte Tipps und Zahlenkombinationen</li>
-      <li>Historische Datenbank der Du&#380;y Lotek-Ziehungen</li>
-      <li>App-Einstellungen</li>
-    </ul>
-    <p>Das Deinstallieren der App l&#246;scht alle diese Daten dauerhaft.</p>
+    <h3>2. Werbung</h3>
+    <p>Die App zeigt keine Werbung an.</p>
 
-    <h3>3. Aktualisierung der Ziehungsdatenbank (Premium-Funktion)</h3>
-    <p>
-      Die Funktion zur Datenbankaktualisierung l&#228;dt eine CSV-Datei mit Ziehungsergebnissen aus einer
-      &#246;ffentlichen Internetquelle herunter. Die Verbindung wird nur auf Wunsch des Nutzers hergestellt.
-      Bei dieser Verbindung werden keine identifizierenden Daten des Nutzers erfasst.
-    </p>
+    <h3>3. Einwilligung für Werbung</h3>
+    <p>Die App enthält keine Werbung, deshalb erscheint keine Einwilligungsabfrage.</p>
 
-    <h3>4. In-App-K&#228;ufe</h3>
-    <p>
-      Der Kauf des Premium-Abonnements wird &#252;ber Google Play abgewickelt.
-      Die App verarbeitet oder speichert keine Zahlungsdaten.
-      Die Datenschutzrichtlinie von Google Play ist verf&#252;gbar unter:
-      <a href="https://policies.google.com/privacy" style="color:#CE93D8;">policies.google.com/privacy</a>
-    </p>
+    <h3>4. Datenbank-Aktualisierung und Käufe</h3>
+    <p>Die Aktualisierung der Ziehungsdatenbank lädt Ergebnisse von öffentlichen Internetservern herunter; wie jede Website sieht ein solcher Server dabei Ihre IP-Adresse. In der App gibt es keine Käufe.</p>
 
-    <h3>5. App-Berechtigungen</h3>
-    <ul>
-      <li><strong>INTERNET</strong> — ausschlie&#223;lich f&#252;r die Aktualisierung der Ziehungsdatenbank (Premium)</li>
-    </ul>
+    <h3>5. Spielschein-Scanner (Kamera)</h3>
+    <p>Der Spielschein-Scanner nutzt die Kamera nur, um die Zahlen und das Ziehungsdatum vom Schein zu lesen. Das Bild wird auf Ihrem Handy analysiert &#8211; es wird weder hochgeladen noch gespeichert. Zum Lesen dient die Bibliothek Google ML Kit, die technische Daten über das Gerät und ihren eigenen Betrieb an Google übermitteln kann, wie in der <a href="https://policies.google.com/privacy" style="color:#CE93D8;">Datenschutzerklärung von Google</a> beschrieben. Die Kameraberechtigung können Sie jederzeit in den Handy-Einstellungen entziehen; dann können Sie ein Foto des Scheins aus der Galerie wählen.</p>
 
-    <h3>6. Geplante &#196;nderungen (Werbung)</h3>
-    <p>
-      In einem kommenden Update planen wir, Werbung (Google AdMob) in der kostenlosen Version der App
-      einzuf&#252;hren. Sobald dies geschieht, wird diese Datenschutzerkl&#228;rung aktualisiert und
-      festlegen, welche Daten (z. B. die Werbe-ID des Ger&#228;ts) dann von Google AdMob verarbeitet werden.
-    </p>
-
-    <h3>7. Kontakt</h3>
-    <p>
-      Zur Datenschutzerkl&#228;rung: <a href="mailto:kontakt@gryliczbowe.com" style="color:#CE93D8;">kontakt@gryliczbowe.com</a>
-    </p>
+    <h3>6. Kontakt</h3>
+    <p>Zur Datenschutzerklärung: <a href="mailto:kontakt@gryliczbowe.com" style="color:#CE93D8;">kontakt@gryliczbowe.com</a></p>
   </section>
 
 </main>
