@@ -130,3 +130,8 @@ table.wyniki td.data { color: #E0E0E0; white-space: nowrap; }
   background: #2E1A47; color: #fff; border: 1px solid #7B1FA2; margin-right: 3px;
 }
 .mini-kulka.euro { background: #4A3B00; border-color: #FFD600; color: #FFD600; }
+
+.byk { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto 22px; border-radius: 16px; }
+.pobierz { display: flex; flex-wrap: wrap; gap: 12px; margin: 14px 0 18px; }
+.pobierz .badge { margin-top: 0; }
+section p.uwaga { font-size: 0.9em; }
