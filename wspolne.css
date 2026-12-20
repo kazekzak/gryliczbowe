@@ -1,9 +1,12 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: 'Segoe UI', sans-serif; background: #0D0D0D; color: #E0E0E0; }
 
+/* Naglowek na wszystkich stronach: nocny Gorzow z zuzlowcami */
 header {
-  background: linear-gradient(135deg, #4A148C, #6A1B9A, #7B1FA2);
-  padding: 60px 20px 40px;
+  min-height: clamp(230px, 33.4vw, 520px);
+  padding: 28px 20px 0;
+  background: linear-gradient(180deg, rgba(8,8,24,0.60), rgba(8,8,24,0) 45%),
+              url(img/naglowek-gorzow.webp) center 30% / cover no-repeat;
   text-align: center;
 }
 header h1 { font-size: 2.4em; color: #fff; letter-spacing: 2px; }
@@ -12,6 +15,9 @@ header .logo { font-size: 2.4em; font-weight: bold; color: #fff; letter-spacing:
 header .logo a { color: inherit; text-decoration: none; }
 
 header p  { margin-top: 12px; font-size: 1.1em; color: #CE93D8; }
+header h1, header .logo, header p { text-shadow: 0 2px 10px #000, 0 0 4px #000; }
+header p { color: #EBD5F2; }
+@media (max-width: 600px) { header { background-position: 93% center; } }
 
 nav {
   background: #1A1A2E;
