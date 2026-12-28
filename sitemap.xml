@@ -122,4 +122,24 @@
   <url><loc>https://gryliczbowe.com/it/guida-powerball.html</loc><priority>0.6</priority></url>
   <url><loc>https://gryliczbowe.com/es/guia-powerball.html</loc><priority>0.6</priority></url>
   <url><loc>https://gryliczbowe.com/es/powerball.html</loc><priority>0.6</priority></url>
+  <url>
+    <loc>https://gryliczbowe.com/edytor-pdf.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gryliczbowe.com/en/pdf-editor.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gryliczbowe.com/de/pdf-editor.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gryliczbowe.com/fr/editeur-pdf.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gryliczbowe.com/it/editor-pdf.html</loc>
+    <priority>0.7</priority>
+  </url>
 </urlset>
