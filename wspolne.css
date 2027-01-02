@@ -1,12 +1,14 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: 'Segoe UI', sans-serif; background: #0D0D0D; color: #E0E0E0; }
 
-/* Naglowek na wszystkich stronach: nocny Gorzow z zuzlowcami */
+/* Naglowek na wszystkich stronach: noworoczny Gorzow z ciezarowka (zima 2027).
+   Nazwa strony stoi nad obrazkiem, zeby nie wchodzila na zyczenia; obrazek widac caly.
+   Powrot do zwyklego tla: img/naglowek-gorzow.webp, styl w historii gita sprzed tej zmiany. */
 header {
-  min-height: clamp(230px, 33.4vw, 520px);
-  padding: 28px 20px 0;
-  background: linear-gradient(180deg, rgba(8,8,24,0.60), rgba(8,8,24,0) 45%),
-              url(img/naglowek-gorzow.webp) center 30% / cover no-repeat;
+  padding: 20px 20px 33.35%;
+  background: linear-gradient(180deg, #06163A, rgba(6,22,58,0) 4%) bottom / 100% 33.35vw no-repeat,
+              url(img/naglowek-nowy-rok-2027.webp) bottom / 100% auto no-repeat,
+              linear-gradient(180deg, #0D0D1C, #06163A 110px);
   text-align: center;
 }
 header h1 { font-size: 2.4em; color: #fff; letter-spacing: 2px; }
@@ -14,10 +16,9 @@ header h1 a { color: inherit; text-decoration: none; }
 header .logo { font-size: 2.4em; font-weight: bold; color: #fff; letter-spacing: 2px; margin: 0; }
 header .logo a { color: inherit; text-decoration: none; }
 
-header p  { margin-top: 12px; font-size: 1.1em; color: #CE93D8; }
+header p  { margin-top: 6px; font-size: 1.1em; color: #CE93D8; }
 header h1, header .logo, header p { text-shadow: 0 2px 10px #000, 0 0 4px #000; }
-header p { color: #EBD5F2; }
-@media (max-width: 600px) { header { background-position: 93% center; } }
+header p { color: #EBD5F2; padding-bottom: 14px; }
 
 nav {
   background: #1A1A2E;
